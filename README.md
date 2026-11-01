@@ -53,7 +53,6 @@ make clean
 make
 ./bin/launch test/sum
 ```
-The `test/Makefile` builds `sum.c` as a 32-bit executable using `-m32 -no-pie -nostdlib`. The included `trace.txt` is a trace from an earlier run of the `sum` test case. It shows three unmapped-page faults, three page mappings, the `_start()` return value, the reported statistics, and cleanup of the mapped pages. The updated source should be rebuilt and rerun in the target Linux/WSL environment before final submission.
 
 
 
